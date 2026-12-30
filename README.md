@@ -3,14 +3,6 @@
 
 ## 🙋‍♂️ about me.
 nothin
-
-
-<br/>
-<br/>
-
-<a href="https://github.com/Hermozot/github-readme-activity-graph"><img alt="Hermozo's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=Hermozot&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
-
-<br/>
 <br/>
 
 ## ❤ Followers
